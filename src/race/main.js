@@ -1,4 +1,4 @@
-const csvUrl = "data/emdat_data.csv";
+const csvUrl = "data/emdat_site.csv";
 // const csvUrl = "src/race/public_emdat_incl_hist_2024-03-26.csv";
 let chart;
 

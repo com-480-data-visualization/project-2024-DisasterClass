@@ -64,7 +64,7 @@
                 <p><strong>Important Note:</strong> Data on disasters can be complex and sensitive, often leading to incomplete datasets. For this visualization, we were only able to retrieve 60% of the geo-coordinates, and not all disasters have complete information across all types of magnitude. Consequently, some disasters may not appear, or may disappear, as you change the magnitude variable.</p>
                 <div id="main-container_spike">
                     <div id="map-and-controls">
-                        <svg id="spike_map"  csv-path="data/emdat_data.csv" map-path="data/countries-50m.json"></svg>
+                        <svg id="spike_map"  csv-path="data/emdat_site.csv" map-path="data/countries-50m.json"></svg>
                         <div id="controls">
                             <button id="playButton" title="Play/Pause"><i class="fas fa-play"></i></button>
                             <input type="range" id="timeSlider" min="0" max="100" value="0">
@@ -255,7 +255,7 @@
                                 </select>
                             </div>
                         </div>
-                        <svg id="choropleth_map" viewBox="0 0 960 500" preserveAspectRatio="xMidYMid meet" csv-path="data/emdat_data.csv" map-path="data/countries-50m.json"></svg>
+                        <svg id="choropleth_map" viewBox="0 0 960 500" preserveAspectRatio="xMidYMid meet" csv-path="data/emdat_site.csv" map-path="data/countries-50m.json"></svg>
                     </div>
                                 
                     <div id="filter-container">

@@ -10,6 +10,10 @@
 
 You can find our website [here](https://com-480-data-visualization.github.io/project-2024-DisasterClass/) ;)
 
+> **Data update (2026):** to follow EM-DAT's terms of use, which do not allow redistributing the database, the repository now contains only the data the website needs: `data/emdat_site.csv`, with the columns the charts read. The full EM-DAT export is available free for non-commercial use at https://public.emdat.be/ (free account); the notebooks expect it in `data/`.
+>
+> EM-DAT data: Emergency Events Database, UCLouvain / CRED, Brussels, Belgium, accessed on 2024-03-26, https://www.emdat.be/
+
 <div id="milestone-1"></div>
 
 ## Milestone 1 (29th March, 5pm)
